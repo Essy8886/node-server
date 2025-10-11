@@ -1,11 +1,23 @@
-const http = require('http');
+const http = require("http");
+const fs = require("fs");
+const path = require("path");
+
+const PORT = 4001; // change if 3000 is busy
 
 const server = http.createServer((req, res) => {
-  res.statusCode = 200;
-  res.setHeader('Content-Type', 'text/plain');
-  res.end('Hello, World! This is Node.js running on Parrot OS.\n');
+  const filePath = path.join(__dirname, "index.html");
+
+  fs.readFile(filePath, (err, data) => {
+    if (err) {
+      res.writeHead(500, { "Content-Type": "text/plain" });
+      res.end("Error loading HTML file");
+    } else {
+      res.writeHead(200, { "Content-Type": "text/html" });
+      res.end(data);
+    }
+  });
 });
 
-server.listen(4000, '127.0.0.1', () => {
-  console.log('Server running at http://127.0.0.1:4000/');
+server.listen(PORT, () => {
+  console.log(`✅ Server running at http://127.0.0.1:${PORT}/`);
 });

@@ -1,7 +1,7 @@
 # Node Server
 
 This is my first Node.js project 🚀.  
-It creates a simple HTTP server that responds with 'Hello, World!' on port 4000.
+It creates a simple HTTP server that responds with 'Hello, World!' on port 3000.
 
 ## How to Run
 
@@ -17,7 +17,7 @@ It creates a simple HTTP server that responds with 'Hello, World!' on port 4000.
    ```
 
 3. Open in your browser:
-   [http://127.0.0.1:4000](http://127.0.0.1:4000)
+   [http://127.0.0.1:3000](http://127.0.0.1:3000)
 
 ## Notes
 - If port 4000 is busy, change the port in `server.js`.

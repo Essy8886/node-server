@@ -1,13 +1,22 @@
 {
-  "name": "node",
+  "name": "day1-html-server",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "This is my first Node.js project 🚀.   It creates a simple HTTP server that responds with 'Hello, World!' on port 4000.",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Essy8886/node-server.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Essy8886/node-server/issues"
+  },
+  "homepage": "https://github.com/Essy8886/node-server#readme"
 }
